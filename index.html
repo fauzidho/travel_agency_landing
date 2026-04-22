@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust | Premium Travel Agency</title>
+    <meta name="description" content="Jelajahi destinasi impian Anda dengan Wanderlust. Layanan perjalanan premium yang menawarkan pengalaman tiada tara.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class='bx bxs-plane-alt'></i> Wanderlust
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinasi</a>
+                <a href="#packages">Paket Tur</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="btn-login">Log In</a>
+                <a href="#" class="btn-primary">Daftar</a>
+            </div>
+            <!-- Mobile Menu Icon (Placeholder) -->
+            <div class="menu-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Temukan Keajaiban Dunia <span>Tanpa Batas</span></h1>
+                <p>Nikmati perjalanan premium yang dirancang khusus untuk Anda. Dari pantai tropis hingga pegunungan bersalju, ciptakan momen tak terlupakan bersama Wanderlust.</p>
+                <a href="#destinations" class="btn-explore">Mulai Menjelajah <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+
+            <!-- Booking Form (Glassmorphism) -->
+            <div class="booking-glass">
+                <h3>Rencanakan Perjalanan Anda</h3>
+                <form class="booking-form" action="#" method="get">
+                    <div class="form-group">
+                        <label for="destination"><i class='bx bx-map'></i> Lokasi</label>
+                        <input type="text" id="destination" placeholder="Mau liburan kemana?">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkin"><i class='bx bx-calendar-event'></i> Check-in</label>
+                        <input type="date" id="checkin">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout"><i class='bx bx-calendar-check' ></i> Check-out</label>
+                        <input type="date" id="checkout">
+                    </div>
+                    <div class="form-group">
+                        <label for="guests"><i class='bx bx-user'></i> Tamu</label>
+                        <select id="guests">
+                            <option>1 Dewasa</option>
+                            <option>2 Dewasa</option>
+                            <option>Keluarga (3-4 Orang)</option>
+                            <option>Grup (> 4 Orang)</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn-submit"><i class='bx bx-search'></i> Cari Tiket</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section id="destinations" class="destinations-section">
+        <div class="section-title">
+            <h2>Destinasi Paling Populer</h2>
+            <p>Pilihan lokasi favorit terbaik untuk liburan Anda tahun ini.</p>
+        </div>
+
+        <div class="destinations-grid">
+            <!-- Card 1 -->
+            <div class="dest-card">
+                <div class="card-img">
+                    <img src="assets/images/dest_bali_1776875647615.png" alt="Pantai Bali">
+                    <div class="badge-price">Mulai $299</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3>Tropical Bali Resort</h3>
+                        <div class="rating"><i class='bx bxs-star'></i> 4.9</div>
+                    </div>
+                    <p class="location"><i class='bx bx-map-pin'></i> Bali, Indonesia</p>
+                    <p class="desc">Nikmati surga tropis berpasir putih dan birunya lautan yang menyegarkan pikiran Anda.</p>
+                    <a href="#" class="btn-card">Lihat Detail</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="dest-card">
+                <div class="card-img">
+                    <img src="assets/images/dest_swiss_1776875667857.png" alt="Swiss Alps">
+                    <div class="badge-price">Mulai $899</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3>Swiss Alps Adventure</h3>
+                        <div class="rating"><i class='bx bxs-star'></i> 4.8</div>
+                    </div>
+                    <p class="location"><i class='bx bx-map-pin'></i> Pegunungan Alpen, Swiss</p>
+                    <p class="desc">Sensasi kabin yang hangat di tengah indahnya lembah dan pegunungan bersalju yang epik.</p>
+                    <a href="#" class="btn-card">Lihat Detail</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="dest-card">
+                <div class="card-img">
+                    <img src="assets/images/dest_kyoto_1776875929122.png" alt="Kyoto Temple">
+                    <div class="badge-price">Mulai $599</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3>Serene Kyoto Spring</h3>
+                        <div class="rating"><i class='bx bxs-star'></i> 4.9</div>
+                    </div>
+                    <p class="location"><i class='bx bx-map-pin'></i> Kyoto, Jepang</p>
+                    <p class="desc">Jelajahi keindahan budaya tradisional dengan mekarnya bunga Sakura di Kyoto.</p>
+                    <a href="#" class="btn-card">Lihat Detail</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class='bx bxs-plane-alt'></i> Wanderlust
+                </a>
+                <p>Website ini merupakan project portfolio yang dibuat untuk demonstrasi landing page dengan desain glassmorphism modern.</p>
+                <div class="social-icons">
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-github'></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Perusahaan</h4>
+                <ul>
+                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="#">Karir</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Bantuan</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Pusat Bantuan</a></li>
+                    <li><a href="#">Syarat & Ketentuan</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Wanderlust Travel Agency Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
